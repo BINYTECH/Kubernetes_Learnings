@@ -4,3 +4,16 @@ Containerization helps package software to serve these goals, enabling applicati
 Kubernetes helps you make sure those containerized applications run where and when you want, and helps them find the resources and tools they need to work.
 Kubernetes is a production-ready, open source platform designed with Google's accumulated experience in container orchestration, combined with best-of-breed ideas from the community.
 
+What is Kubernetes Clusters ?
+Kubernetes is a production-grade, open-source platform that orchestrates the placement (scheduling) and execution of application containers within and across computer clusters.
+Kubernetes coordinates a highly available cluster of computers that are connected to work as a single unit. 
+The abstractions in Kubernetes allow you to deploy containerized applications to a cluster without tying them specifically to individual machines. 
+To make use of this new model of deployment, applications need to be packaged in a way that decouples them from individual hosts: they need to be containerized. 
+Containerized applications are more flexible and available than in past deployment models, where applications were installed directly onto specific machines as packages deeply integrated into the host.
+Kubernetes automates the distribution and scheduling of application containers across a cluster in a more efficient way. Kubernetes is an open-source platform and is production-ready.
+
+A Kubernetes cluster consists of two types of resources:
+  The Control Plane coordinates the cluster
+  Nodes are the workers that run applications
+
+
